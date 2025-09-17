@@ -1,0 +1,20 @@
+{
+    "source": {
+    "include": ["main.js", "tutorial/cliente.md"],
+    "includePattern": ".+\\.js(doc|x)?$|.+\\.md$",
+    "excludePattern": "(^|\\/|\\\\)_"
+    },
+
+    "opts": {
+    "destination": "./docs",
+    "recurse": true,
+    "tutorial": "tutorial"
+    },
+
+    "templates": {
+    "default": {
+    "includeDate": false
+    }
+
+    }
+}
